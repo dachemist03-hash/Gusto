@@ -1,1 +1,13 @@
-Testing for AI Invester Agent
+{
+  "name": "investo-ai-analyst",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
